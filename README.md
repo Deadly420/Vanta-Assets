@@ -5,7 +5,6 @@ Files the Vanta client downloads on first run into `%APPDATA%\Vanta Client`, kee
 - `Assets/vanta_logo.png`: home-screen logo
 - `Assets/vanta_v.png`: menu logo mark
 - `CustomSounds/Enable.wav`, `CustomSounds/Disable.wav`: Custom toggle sounds
-- `CustomSounds/Alerts/`: the Low Health and Threat Alert sounds (`Heartbeat.wav`, `Alarm.wav`, `RadarPing.wav`, `Chime.wav`, `Bell.wav`)
 - `Assets/icons-1.bin`: interface icons (Lucide, see `LUCIDE_LICENSE`)
 - `Assets/logo-1.bin`: the logo as meshes
 - `Assets/shaders-4.bin`: compiled outline shaders (current; `shaders-1.bin` and `shaders-2.bin` stay for older clients)
